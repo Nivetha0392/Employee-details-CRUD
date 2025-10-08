@@ -1,0 +1,107 @@
+/* Container */
+.adduser-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form styles */
+.adduser-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 20px;
+  margin-bottom: 25px;
+}
+
+.adduser-form label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.adduser-form input {
+  width: 90%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.adduser-form input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(252, 20, 12, 0.4);
+}
+
+/* Buttons */
+.adduser-form button {
+  grid-column: span 2;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.adduser-form button:hover {
+  background: #024286;
+}
+
+/* Table */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.user-table th,
+.user-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.user-table th {
+  background: #007bff;
+  color: white;
+  font-weight: 600;
+}
+
+.user-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.user-table button {
+  padding: 6px 12px;
+  margin: 0 3px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.user-table button:first-child {
+  background: #ffc107;
+  color: #222;
+}
+
+.user-table button:first-child:hover {
+  background: #e0a800;
+}
+
+.user-table button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+.user-table button:last-child:hover {
+  background: #b52d3a;
+}
